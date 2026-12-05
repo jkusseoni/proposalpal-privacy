@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ProposalPal Privacy Policy</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1f2430; --muted:#5b6475; --line:#e3e6ee; --accent:#4f46e5; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12141a; --fg:#e8eaf0; --muted:#a0a8ba; --line:#2a2f3b; --accent:#8b86ff; }
+  }
+  html { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 6px; padding-top: 16px; border-top: 1px solid var(--line); }
+  p, li { margin: 6px 0; }
+  ul { padding-left: 20px; }
+  .meta { color: var(--muted); font-size: .9rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>ProposalPal Privacy Policy</h1>
+  <p class="meta">Effective date: 3 December 2026 · Operated by Jayant Kumar, India · Contact: <a href="mailto:jkusseoni@gmail.com">jkusseoni@gmail.com</a></p>
+
+  <p>ProposalPal is a Chrome extension that helps freelancers and job seekers. When you click it on a job page, it creates a match score, a proposal draft or a follow-up message. This policy explains what data the extension handles. ProposalPal is an independent product and is not affiliated with Upwork, LinkedIn, Naukri or Anthropic.</p>
+
+  <h2>1. What we collect and when</h2>
+  <p>ProposalPal reads a job page and contacts our server <strong>only when you click</strong> one of its tabs (Match score, Proposal or Follow-up). At that moment the following is sent to our server:</p>
+  <ul>
+    <li><strong>Your profile</strong>, as you typed it in the extension popup: name, title, skills, experience, portfolio link, tone, niche and humanize setting.</li>
+    <li><strong>From the job page:</strong> the site name (Upwork, LinkedIn or Naukri), the job title and the job description, or the text you highlighted.</li>
+    <li><strong>An anonymous install ID</strong> (a random code created by the extension) and, if you entered one, your <strong>Pro license key</strong>.</li>
+  </ul>
+  <p>We do not send the page URL, your browsing history, your account details on those sites or your past proposals.</p>
+
+  <h2>2. Why we use it</h2>
+  <p>Only to generate the match score, proposal or follow-up you asked for, and to enforce usage limits (free plan limits, Pro fair-use limits and abuse prevention). We do not use your data for advertising, profiling or any unrelated purpose, and we do not sell it.</p>
+
+  <h2>3. Who processes it</h2>
+  <ul>
+    <li><strong>Vercel</strong> hosts our server. Like most hosting providers, it may keep standard technical request logs (for example IP address and timestamps).</li>
+    <li><strong>Anthropic</strong> receives your profile and the job text so its AI model can write the result. See <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a>.</li>
+    <li><strong>Upstash</strong> (Redis database) stores the usage counters described below.</li>
+  </ul>
+
+  <h2>4. What we store</h2>
+  <p>On our side we store only usage counters and limits data: the install ID, a salted hash of your IP address (not the raw IP), a hash of your license key together with the install IDs that used it, and daily Pro usage. These counters expire automatically (about one month for monthly counters, about one day for daily ones).</p>
+  <p>We do not store the job text, your profile or the generated text on our own storage.</p>
+
+  <h2>5. Data stored in your browser</h2>
+  <p>Your profile, install ID and license key are saved in your browser using Chrome’s extension storage (<code>chrome.storage.local</code>). Uninstalling the extension removes this local data.</p>
+
+  <h2>6. What ProposalPal does not do</h2>
+  <ul>
+    <li>It does not apply to jobs, submit proposals or send messages for you. You copy the draft and submit it yourself.</li>
+    <li>It does not scrape jobs in bulk or run in the background. It acts only when you click.</li>
+    <li>It does not read pages outside Upwork, LinkedIn and Naukri.</li>
+  </ul>
+
+  <h2>7. Accuracy of generated text</h2>
+  <p>Drafts are written by an AI model and may contain mistakes. Please read and edit every draft before you send it.</p>
+
+  <h2>8. Children</h2>
+  <p>ProposalPal is not intended for anyone under 18.</p>
+
+  <h2>9. Changes</h2>
+  <p>If we change how data is handled, we will update this page and the effective date.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions or requests: <a href="mailto:jkusseoni@gmail.com">jkusseoni@gmail.com</a></p>
+</main>
+</body>
+</html>
