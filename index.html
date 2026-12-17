@@ -22,8 +22,9 @@
 </head>
 <body>
 <main>
+  <nav><a href="./">Privacy</a><a href="about.html">About</a><a href="pricing.html">Pricing</a><a href="terms.html">Terms</a><a href="refund.html">Cancellation &amp; Refunds</a><a href="delivery.html">Delivery</a><a href="contact.html">Contact</a></nav>
   <h1>ProposalPal Privacy Policy</h1>
-  <p class="meta">Effective date: 3 December 2026 · Operated by Jayant Kumar, India · Contact: <a href="mailto:jkusseoni@gmail.com">jkusseoni@gmail.com</a></p>
+  <p class="meta">Effective date: 3 December 2026 · Updated: 16 December 2026 · Operated by Jayant Kumar, India · Contact: <a href="mailto:jkusseoni@gmail.com">jkusseoni@gmail.com</a></p>
 
   <p>ProposalPal is a Chrome extension that helps freelancers and job seekers. When you click it on a job page, it creates a match score, a proposal draft or a follow-up message. This policy explains what data the extension handles. ProposalPal is an independent product and is not affiliated with Upwork, LinkedIn, Naukri or Anthropic.</p>
 
@@ -37,17 +38,19 @@
   <p>We do not send the page URL, your browsing history, your account details on those sites or your past proposals.</p>
 
   <h2>2. Why we use it</h2>
-  <p>Only to generate the match score, proposal or follow-up you asked for, and to enforce usage limits (free plan limits, Pro fair-use limits and abuse prevention). We do not use your data for advertising, profiling or any unrelated purpose, and we do not sell it.</p>
+  <p>Only to generate the match score, proposal or follow-up you asked for, to turn on Pro after a payment, and to enforce usage limits (free plan limits, Pro fair-use limits and abuse prevention). We do not use your data for advertising, profiling or any unrelated purpose, and we do not sell it.</p>
 
   <h2>3. Who processes it</h2>
   <ul>
     <li><strong>Vercel</strong> hosts our server. Like most hosting providers, it may keep standard technical request logs (for example IP address and timestamps).</li>
     <li><strong>Anthropic</strong> receives your profile and the job text so its AI model can write the result. See <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a>.</li>
-    <li><strong>Upstash</strong> (Redis database) stores the usage counters described below.</li>
+    <li><strong>Upstash</strong> (Redis database) stores the usage counters and Pro license records described below.</li>
+    <li><strong>Razorpay</strong> processes Pro payments on its own payment page. Razorpay collects the payment details it needs (such as your name, email, phone and payment method) under <a href="https://razorpay.com/privacy/">Razorpay’s privacy policy</a>. ProposalPal never receives your card, UPI or bank details.</li>
   </ul>
 
   <h2>4. What we store</h2>
   <p>On our side we store only usage counters and limits data: the install ID, a salted hash of your IP address (not the raw IP), a hash of your license key together with the install IDs that used it, and daily Pro usage. These counters expire automatically (about one month for monthly counters, about one day for daily ones).</p>
+  <p>If you buy Pro, we also store a Pro license record: a hash of your license key, the plan, its expiry date, the Razorpay payment ID and the install ID you paid from. We keep it until about one year after your Pro period ends, for support, refunds and tax records.</p>
   <p>We do not store the job text, your profile or the generated text on our own storage.</p>
 
   <h2>5. Data stored in your browser</h2>
