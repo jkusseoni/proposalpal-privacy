@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ProposalPal – AI proposal writer for Upwork, LinkedIn and Naukri</title>
+<meta name="description" content="Write a proposal that fits the job in seconds, from your own saved profile. Works on Upwork, LinkedIn and Naukri. Free to start.">
+<meta property="og:title" content="ProposalPal – AI proposal writer">
+<meta property="og:description" content="Tailored proposals and cover letters on Upwork, LinkedIn and Naukri, from your own profile. Free to start.">
+<style>
+  :root { --bg:#ffffff; --fg:#1f2430; --muted:#5b6475; --line:#e3e6ee; --accent:#4f46e5; --soft:#eef0ff; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12141a; --fg:#e8eaf0; --muted:#a0a8ba; --line:#2a2f3b; --accent:#8b86ff; --soft:#1d1f2e; }
+  }
+  html { box-sizing: border-box; } *,*:before,*:after { box-sizing: inherit; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 20px 64px; }
+  nav { font-size:.95rem; margin-bottom:28px; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; }
+  nav .brand { font-weight:700; color:var(--fg); text-decoration:none; margin-right:auto; }
+  a { color: var(--accent); }
+  h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height:1.2; margin: 0 0 12px; }
+  h2 { font-size: 1.3rem; margin: 48px 0 12px; }
+  .lead { font-size:1.15rem; color:var(--muted); margin:0 0 6px; }
+  .hi { color:var(--muted); margin:0 0 22px; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:14px 24px; border-radius:10px; font-size:1.05rem; }
+  .cta:hover { filter:brightness(1.08); }
+  .small { font-size:.9rem; color:var(--muted); }
+  .mobile-note { display:none; background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin:14px 0; }
+  .mobile-note button { margin-top:8px; padding:8px 14px; border-radius:8px; border:1px solid var(--accent); background:transparent; color:var(--accent); font:inherit; cursor:pointer; }
+  .demo { margin:32px 0 0; border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  .demo .bar { background:var(--soft); padding:8px 14px; font-size:.85rem; color:var(--muted); border-bottom:1px solid var(--line); }
+  .demo .body { display:grid; grid-template-columns: 1fr 1fr; }
+  .demo .job, .demo .panel { padding:16px 18px; }
+  .demo .panel { border-left:1px solid var(--line); background:var(--soft); }
+  .demo h3 { margin:0 0 6px; font-size:1rem; }
+  .score { display:inline-block; background:#16a34a; color:#fff; border-radius:999px; padding:2px 10px; font-size:.85rem; font-weight:600; }
+  .draft { margin-top:10px; font-size:.92rem; background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
+  .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; }
+  .card { border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card h3 { margin:0 0 6px; font-size:1.05rem; }
+  .card p { margin:0; color:var(--muted); font-size:.95rem; }
+  ol.steps { padding-left:22px; } ol.steps li { margin:8px 0; }
+  .sites { display:flex; gap:10px; flex-wrap:wrap; }
+  .pill { border:1px solid var(--line); border-radius:999px; padding:4px 14px; }
+  table { border-collapse:collapse; width:100%; margin:10px 0; }
+  th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top; }
+  details { border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:8px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  footer { margin-top:56px; padding-top:16px; border-top:1px solid var(--line); font-size:.9rem; color:var(--muted); }
+  .center { text-align:center; margin-top:40px; }
+  @media (max-width: 680px) {
+    .demo .body, .grid { grid-template-columns: 1fr; }
+    .demo .panel { border-left:0; border-top:1px solid var(--line); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav>
+    <a class="brand" href="start.html">ProposalPal</a>
+    <a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="./">Privacy</a><a href="contact.html">Contact</a>
+  </nav>
+
+  <h1>Write a proposal that fits the job, in seconds.</h1>
+  <p class="lead">ProposalPal reads the job post and writes a tailored proposal or cover letter from your own saved profile, right on Upwork, LinkedIn and Naukri.</p>
+  <p class="hi">Har job ke liye naya proposal likhne ka time bachao. Apni profile ek baar save karo, baaki ProposalPal karega.</p>
+
+  <a class="cta js-store" href="#">Add to Chrome – it's free</a>
+  <p class="small">Free plan: 5 uses of each feature every month. No card needed.</p>
+
+  <div class="mobile-note" id="mobileNote">
+    ProposalPal is a Chrome extension, so it works on a computer (laptop or desktop) in Chrome. Phone par nahi chalta.
+    <br><button type="button" id="copyLink">Copy link to open on your computer</button>
+  </div>
+
+  <div class="demo" aria-label="Example of ProposalPal on a job post">
+    <div class="bar">Example: ProposalPal on an Upwork job</div>
+    <div class="body">
+      <div class="job">
+        <h3>Shopify store setup and speed fixes</h3>
+        <p class="small">Need someone to set up a Shopify theme, fix page speed and connect WhatsApp chat. Share similar work.</p>
+      </div>
+      <div class="panel">
+        <span class="score">Match 82%</span>
+        <div class="draft">Hi, I have set up and sped up Shopify stores for small brands, including theme changes and WhatsApp chat. For your store I would start with an image and app audit, then…</div>
+        <p class="small" style="margin:8px 0 0">Edit it, then paste it into your proposal.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="card"><h3>Match score</h3><p>See how well a job fits your skills before you spend Connects or time on it.</p></div>
+    <div class="card"><h3>Proposal and cover letter</h3><p>A first draft written for that job, from your own experience, ready to edit.</p></div>
+    <div class="card"><h3>Follow-up</h3><p>A short, polite follow-up message when a client goes quiet.</p></div>
+  </div>
+
+  <h2>Works on</h2>
+  <div class="sites"><span class="pill">Upwork</span><span class="pill">LinkedIn</span><span class="pill">Naukri</span></div>
+
+  <h2>How to start</h2>
+  <ol class="steps">
+    <li>Click <strong>Add to Chrome</strong> on a computer.</li>
+    <li>Open ProposalPal and save your profile once: skills, experience and a few past projects.</li>
+    <li>Open any job on Upwork, LinkedIn or Naukri and click the ProposalPal button.</li>
+  </ol>
+
+  <h2>Pricing</h2>
+  <table>
+    <tr><th>Plan</th><th>Price</th><th>What you get</th></tr>
+    <tr><td><strong>Free</strong></td><td>₹0</td><td>5 uses of each feature every month</td></tr>
+    <tr><td><strong>Pro – 1 month</strong></td><td>₹199</td><td>Up to 30 generations a day for 30 days, on 2 browsers</td></tr>
+    <tr><td><strong>Pro – 1 year</strong></td><td>₹1,499</td><td>Same as Pro, for 365 days</td></tr>
+  </table>
+  <p class="small">One-time payment through Razorpay. It does not renew by itself. Full details on the <a href="pricing.html">pricing page</a>.</p>
+
+  <h2>Questions</h2>
+  <details><summary>Is my profile safe?</summary><p>Your profile is saved in your own browser and is sent to the ProposalPal server only when you ask it to write something. ProposalPal does not post or send anything for you. See the <a href="./">privacy policy</a>.</p></details>
+  <details><summary>Does it send proposals by itself?</summary><p>No. It writes a draft, and you decide what to edit and submit.</p></details>
+  <details><summary>Does it work on my phone?</summary><p>No. Chrome extensions need Chrome on a laptop or desktop.</p></details>
+
+  <div class="center">
+    <a class="cta js-store" href="#">Add to Chrome – it's free</a>
+  </div>
+
+  <footer>
+    ProposalPal · Operated by Jayant Kumar, India · <a href="mailto:jkusseoni@gmail.com">jkusseoni@gmail.com</a><br>
+    <a href="terms.html">Terms</a> · <a href="refund.html">Cancellation &amp; Refunds</a> · <a href="delivery.html">Delivery</a> · <a href="./">Privacy</a>
+  </footer>
+</main>
+<script>
+  // Paste your Chrome Web Store listing link here (the address of the ProposalPal page on the store).
+  var STORE_LINK = "https://chromewebstore.google.com/detail/proposalpal-ai-proposal-w/jiobeppbfnddnfnjcanlchphhoclmceo";
+
+  // Pass utm tags from this page (for example from a Google ad) on to the store, so installs can be tracked.
+  (function () {
+    var here = new URLSearchParams(location.search);
+    var keep = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"];
+    var link = STORE_LINK;
+    try {
+      var u = new URL(STORE_LINK);
+      var has = false;
+      keep.forEach(function (k) { if (here.get(k)) { u.searchParams.set(k, here.get(k)); has = true; } });
+      if (!has) { u.searchParams.set("utm_source", "website"); u.searchParams.set("utm_medium", "landing"); }
+      link = u.toString();
+    } catch (e) { link = "#"; }
+    document.querySelectorAll(".js-store").forEach(function (a) { a.href = link; a.target = "_blank"; a.rel = "noopener"; });
+
+    if (/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)) {
+      document.getElementById("mobileNote").style.display = "block";
+      document.getElementById("copyLink").addEventListener("click", function () {
+        var t = this;
+        navigator.clipboard.writeText(location.href.split("?")[0]).then(function () { t.textContent = "Link copied"; });
+      });
+    }
+  })();
+</script>
+</body>
+</html>
